@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ly Phin | Junior Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Ly Phin, a Junior Web Developer and Computer Science student at the Royal University of Phnom Penh, Cambodia. Frontend, backend and full-stack projects." />
+  <meta name="theme-color" content="#080B12" />
+  <meta property="og:title" content="Ly Phin | Junior Web Developer" />
+  <meta property="og:description" content="Computer Science student and aspiring full-stack web developer from Cambodia." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!-- Apply the saved theme before first paint to avoid a flash -->
+  <script>
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+  <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Reusable SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 3.3 2.9 10.5c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.8-1.3-1.5ZM8.4 13.2l9.3-5.9c.4-.3.8-.1.5.2l-7.6 7-.3 3.2-1.9-4.5Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 20h16"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"/></symbol>
+    <symbol id="i-lang" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v14H4zM8 10l2 2-2 2m4 0h4"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3Zm0 0v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.7 2.7-2.3-.7-.7-2.3 2.7-2.7Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-6v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21Zm0-8.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Ly Phin, home"><img src="assets/images/logo.jpg" alt="" width="42" height="42" /></a>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="glow glow-blue" aria-hidden="true"></div>
+      <div class="glow glow-purple" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-hello">Hello, I'm</p>
+          <h1 id="hero-title" class="hero-name gradient-text">Ly Phin</h1>
+          <!-- Typed by JS; the full text stays here for screen readers and SEO -->
+          <p class="hero-role" id="hero-role" aria-label="Junior Web Developer"><span id="typed" aria-hidden="true">Junior Web Developer</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero-intro">
+            I'm a Computer Science student at the Royal University of Phnom Penh. I build websites
+            and small systems, and I'm working toward a career in frontend, backend and full-stack development.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="assets/documents/Ly-Phin-CV.pdf" class="btn btn-ghost" download="Ly-Phin-CV.pdf">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download CV
+            </a>
+          </div>
+          <ul class="social-row" aria-label="Social links">
+            <li><a class="social-btn" data-social="github" href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a></li>
+            <li><a class="social-btn" data-social="email" href="#" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <!-- Replace assets/images/profile.jpg to change this photo (4:5 portrait works best) -->
+            <img src="assets/images/profile.jpg" width="640" height="800" alt="Portrait of Ly Phin" fetchpriority="high" />
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ============ AT A GLANCE ============ -->
+    <section class="stats" aria-label="At a glance">
+      <div class="container stats-grid">
+        <div class="stat glass reveal"><strong data-count="3">3</strong><span>Featured projects</span></div>
+        <div class="stat glass reveal"><strong data-count="11">11</strong><span>Technologies &amp; tools</span></div>
+        <div class="stat glass reveal"><strong data-count="3">3</strong><span>Focus areas: Frontend, Backend, Full-Stack</span></div>
+        <div class="stat glass reveal"><strong>RUPP</strong><span>Computer Science student</span></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="about-title" class="section-title">About <span class="gradient-text">me</span></h2>
+          <p class="section-sub">A student developer who enjoys turning ideas into working software.</p>
+        </header>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I'm a Computer Science student at the Royal University of Phnom Penh (RUPP). My interest in web development started with a simple question: how does a page on the screen actually get built? Learning HTML, CSS and JavaScript gave me the answer, and I've wanted to build more ever since.</p>
+            <p>I enjoy technology and programming in general, from C and C++ fundamentals to databases, hardware projects and the web. I like understanding how a system works from the inside, and I keep improving by building small projects and learning from mistakes.</p>
+            <p>My goal is to become a professional web developer who can work across the frontend and the backend, write clean code, and keep learning with a team.</p>
+          </div>
+          <aside class="about-card glass reveal" aria-label="Quick facts">
+            <h3>Quick facts</h3>
+            <dl class="facts">
+              <div><dt>Name</dt><dd>Ly Phin</dd></div>
+              <div><dt>Role</dt><dd>Junior Web Developer</dd></div>
+              <div><dt>University</dt><dd>Royal University of Phnom Penh</dd></div>
+              <div><dt>Department</dt><dd>Computer Science</dd></div>
+              <div><dt>Location</dt><dd>Cambodia</dd></div>
+              <div><dt>Languages</dt><dd>Khmer, English</dd></div>
+              <div><dt>Interested in</dt><dd>Frontend, Backend, Full-Stack</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="skills-title" class="section-title">Technical <span class="gradient-text">skills</span></h2>
+          <p class="section-sub">Tools and languages I use while studying and building projects. The level tags are editable in index.html.</p>
+        </header>
+        <div class="skills-grid">
+          <!-- To edit a skill, change the name or the level tag (Learning / Practising / Comfortable) -->
+          <article class="skill-group glass reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg> Frontend Development</h3>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-badge">H5</span><span class="skill-name">HTML5</span><span class="level">Comfortable</span></li>
+              <li class="skill"><span class="skill-badge">C3</span><span class="skill-name">CSS3</span><span class="level">Comfortable</span></li>
+              <li class="skill"><span class="skill-badge">JS</span><span class="skill-name">JavaScript</span><span class="level">Practising</span></li>
+            </ul>
+          </article>
+          <article class="skill-group glass reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-lang"/></svg> Programming Languages</h3>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-badge">C</span><span class="skill-name">C</span><span class="level">Practising</span></li>
+              <li class="skill"><span class="skill-badge">C+</span><span class="skill-name">C++</span><span class="level">Practising</span></li>
+              <li class="skill"><span class="skill-badge">Py</span><span class="skill-name">Python</span><span class="level">Practising</span></li>
+              <li class="skill"><span class="skill-badge">Jv</span><span class="skill-name">Java</span><span class="level">Learning</span></li>
+            </ul>
+          </article>
+          <article class="skill-group glass reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-db"/></svg> Database</h3>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-badge">My</span><span class="skill-name">MySQL</span><span class="level">Practising</span></li>
+            </ul>
+          </article>
+          <article class="skill-group glass reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-tools"/></svg> Development Tools</h3>
+            <ul class="skill-list">
+              <li class="skill"><span class="skill-badge">Gi</span><span class="skill-name">Git</span><span class="level">Practising</span></li>
+              <li class="skill"><span class="skill-badge">GH</span><span class="skill-name">GitHub</span><span class="level">Practising</span></li>
+              <li class="skill"><span class="skill-badge">VS</span><span class="skill-name">Visual Studio Code</span><span class="level">Comfortable</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="projects-title" class="section-title">Featured <span class="gradient-text">projects</span></h2>
+          <p class="section-sub">Example entries. Replace the text, screenshots and links with your real projects.</p>
+        </header>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="chip" data-filter="database" aria-pressed="false">Database</button>
+          <button type="button" class="chip" data-filter="hardware" aria-pressed="false">Hardware</button>
+        </div>
+        <div class="projects-grid">
+          <!-- Links for each project are set in js/script.js (CONFIG.projects). Edit the text and details here. -->
+          <article class="project-card glass reveal" data-category="hardware" data-project="smart-attendance" data-details="Built for a Computer Architecture course. An ESP32 microcontroller reads RFID cards and records each check-in to Google Sheets, so attendance can be reviewed online.">
+            <button type="button" class="project-thumb" aria-label="View details of Smart Attendance System">
+              <img src="assets/images/project-1.jpg" width="1280" height="720" loading="lazy" alt="Smart Attendance System cover image" />
+              <span class="thumb-hint">View details</span>
+            </button>
+            <div class="project-body">
+              <h3>Smart Attendance System</h3>
+              <p>An attendance tracker that reads RFID cards with an ESP32 and logs each check-in to a Google Sheet.</p>
+              <ul class="tags"><li>ESP32</li><li>RFID</li><li>Google Sheets</li></ul>
+              <div class="project-links">
+                <a class="btn btn-small btn-ghost" data-action="github" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+                <a class="btn btn-small btn-primary" data-action="demo" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass reveal" data-category="database" data-project="library-system" data-details="A relational database that models books, members and loans as linked tables in MySQL, with SQL queries for everyday library tasks such as lending and returning books.">
+            <button type="button" class="project-thumb" aria-label="View details of Library Management System">
+              <img src="assets/images/project-2.jpg" width="1280" height="720" loading="lazy" alt="Library Management System database diagram" />
+              <span class="thumb-hint">View details</span>
+            </button>
+            <div class="project-body">
+              <h3>Library Management System</h3>
+              <p>A database design for managing books, members and loans, with SQL queries for common library tasks.</p>
+              <ul class="tags"><li>MySQL</li><li>SQL</li></ul>
+              <div class="project-links">
+                <a class="btn btn-small btn-ghost" data-action="github" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+                <a class="btn btn-small btn-primary" data-action="demo" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card glass reveal" data-category="web" data-project="portfolio-site" data-details="The site you are looking at: built with plain HTML, CSS and JavaScript, with a dark and light theme, scroll animations, a project filter and a validated contact form.">
+            <button type="button" class="project-thumb" aria-label="View details of Personal Portfolio Website">
+              <img src="assets/images/project-3.jpg" width="1280" height="720" loading="lazy" alt="Personal Portfolio Website mockup" />
+              <span class="thumb-hint">View details</span>
+            </button>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>This responsive portfolio, built from scratch without frameworks to practise semantic markup, CSS and JavaScript.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a class="btn btn-small btn-ghost" data-action="github" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+                <a class="btn btn-small btn-primary" data-action="demo" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-note" id="projects-empty" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section section-alt" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="education-title" class="section-title"><span class="gradient-text">Education</span></h2>
+          <p class="section-sub">My studies at a glance.</p>
+        </header>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card glass">
+              <p class="timeline-date">2024 to Present</p>
+              <h3>Royal University of Phnom Penh (RUPP)</h3>
+              <p class="timeline-sub">Department of Computer Science</p>
+              <p>Bachelor's degree in Computer Science. Expected graduation: 2028.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="contact-title" class="section-title">Get in <span class="gradient-text">touch</span></h2>
+          <p class="section-sub">Looking for a junior developer, an internship or a small web project? Send me a message.</p>
+        </header>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form glass reveal" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required minlength="2" />
+              <p class="error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+              <p class="error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" required minlength="3" />
+              <p class="error" id="subject-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+              <p class="error" id="message-error" aria-live="polite"></p>
+            </div>
+            <!-- Honeypot field: hidden from people, filled by spam bots -->
+            <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
+            <button type="submit" class="btn btn-primary btn-block" id="send-btn">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-info reveal">
+            <ul class="contact-list">
+              <li><a class="contact-link glass" data-social="email" href="#"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email</strong><small data-email-text>your.email@example.com</small></span></a></li>
+              <li><a class="contact-link glass" data-social="github" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span><strong>GitHub</strong><small>View my code</small></span></a></li>
+              <li><a class="contact-link glass" data-social="telegram" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg><span><strong>Telegram</strong><small>Chat with me</small></span></a></li>
+            </ul>
+            <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Based in Cambodia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo" aria-label="Back to home"><img src="assets/images/logo.jpg" alt="" width="42" height="42" /></a>
+        <span>Ly Phin</span>
+      </div>
+      <ul class="social-row" aria-label="Social links">
+        <li><a class="social-btn" data-social="github" href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a></li>
+        <li><a class="social-btn" data-social="telegram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg class="icon"><use href="#i-telegram"/></svg></a></li>
+        <li><a class="social-btn" data-social="email" href="#" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year">2026</span> Ly Phin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+  </button>
+
+    <!-- Project details dialog (filled by js/script.js) -->
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dlg-title">
+    <button type="button" class="dlg-close icon-btn" id="dlg-close" aria-label="Close details"><span aria-hidden="true">&times;</span></button>
+    <img id="dlg-img" src="" alt="" width="1280" height="720" />
+    <div class="dlg-body">
+      <h3 id="dlg-title"></h3>
+      <p id="dlg-desc"></p>
+      <p id="dlg-details" class="dlg-details"></p>
+      <ul class="tags" id="dlg-tags"></ul>
+      <div class="project-links" id="dlg-links"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
